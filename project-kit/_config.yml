@@ -1,0 +1,22 @@
+# Copy this file and the _layouts/ folder into the ROOT of a project repo,
+# then turn on Pages: Settings -> Pages -> Deploy from a branch -> main, / (root).
+# GitHub renders README.md as the page, wrapped in the alexlorman.com look.
+
+title: ""            # optional; otherwise the README's first heading is used
+
+markdown: kramdown
+kramdown:
+  input: GFM         # GitHub-flavoured markdown, same as the README view on github.com
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+# Folders/files Jekyll should not publish. Add your build/output folders here.
+exclude:
+  - .pio
+  - .vscode
+  - build
+  - node_modules
+  - "*.bin"
+  - "*.elf"

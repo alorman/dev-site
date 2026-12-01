@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Name — Alex Lorman</title>
+<meta name="description" content="One-line description of the project.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<!-- Hand-built project page, same building blocks as the main site's pages.
+     Put this file at docs/index.html in the project repo, images in docs/images/,
+     then Settings -> Pages -> Deploy from a branch -> main, /docs.
+     Shared CSS/JS come from the main site via /assets/...; project images use
+     relative paths (images/...). -->
+<header class="site-header">
+  <a class="site-title" href="/">Alex Lorman</a>
+  <a class="site-nav" href="/index/">&larr; All projects</a>
+</header>
+<main id="page">
+
+<div class="row"><div class="col span-12">
+  <div class="block b-text"><div class="text">
+    <h1>Project Name</h1>
+    <ul>
+      <li><h2>First headline bullet, like the existing project pages</h2></li>
+      <li><h2>Second headline bullet</h2></li>
+    </ul>
+  </div></div>
+</div></div>
+
+<div class="row">
+  <div class="col span-8">
+    <div class="block b-image-classic">
+      <figure class="img-block cap-overlay">
+        <div class="frame"><img src="images/hero.jpg" alt="Describe the photo" data-full="images/hero.jpg"></div>
+        <figcaption><p>Caption shown on hover.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="col span-4">
+    <div class="block b-text"><div class="text">
+      <p>Body text goes here.</p>
+      <p><a href="https://github.com/alorman/REPO">Source on GitHub</a></p>
+    </div></div>
+  </div>
+</div>
+
+<div class="row"><div class="col span-12">
+  <div class="block b-gallery">
+    <div class="gallery-grid" style="--cols:3;--gap:20px;--aspect:1">
+      <div class="slide"><div class="thumb"><img src="images/1.jpg" alt="" data-full="images/1.jpg"></div></div>
+      <div class="slide"><div class="thumb"><img src="images/2.jpg" alt="" data-full="images/2.jpg"></div></div>
+      <div class="slide"><div class="thumb"><img src="images/3.jpg" alt="" data-full="images/3.jpg"></div></div>
+    </div>
+  </div>
+</div></div>
+
+</main>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

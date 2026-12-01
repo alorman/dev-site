@@ -41,9 +41,10 @@ Add `data-full="…"` to an `<img>` to make it open full size when clicked.
 ## Future project pages
 
 Any other repo of yours with GitHub Pages turned on is served at
-`alexlorman.com/<repo-name>/` once this site holds the custom domain. Publish a
-project's page from its `/docs` folder or a `gh-pages` branch, then add a tile for it
-to `index/index.html`.
+`alexlorman.com/<repo-name>/` once this site holds the custom domain. See
+[project-kit/](project-kit/README.md) for files to copy into a project repo (either its
+README rendered in this site's look, or a hand-built `docs/` page) and for how to add
+its tile to `index/index.html`.
 
 ## Going live on alexlorman.com
 

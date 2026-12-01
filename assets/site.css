@@ -196,6 +196,39 @@ img[data-full] { cursor: zoom-in; }
 }
 .lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 0 30px rgba(0,0,0,.15); }
 
+/* Project pages rendered from a repo README (see project-kit/) */
+.site-nav {
+  display: block;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.md { max-width: 860px; margin: 0 auto; }
+.md img { max-width: 100%; height: auto; }
+.md ul, .md ol { padding-left: 1.5em; }
+.md li { margin: .2em 0; }
+.md code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: .85em;
+  background: #f3f3f3;
+  padding: .1em .35em;
+}
+.md pre {
+  background: #f6f6f6;
+  padding: 12px 16px;
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0 0 1em;
+}
+.md pre code { background: none; padding: 0; font-size: inherit; }
+.md table { border-collapse: collapse; margin: 0 0 1em; display: block; overflow-x: auto; }
+.md th, .md td { border: 1px solid #ddd; padding: 6px 12px; text-align: left; }
+.md th { font-weight: 500; }
+.md hr { margin: 2em 0; }
+
 /* Mobile: Squarespace stacks columns below 640px */
 @media (max-width: 640px) {
   .row { display: block; margin: 0; }
