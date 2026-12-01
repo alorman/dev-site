@@ -1,5 +1,7 @@
 // Slideshow galleries and the "view fullsize" lightbox. No dependencies.
 (function () {
+  if (window.__alexlormanSite) return;  // safe to include twice
+  window.__alexlormanSite = true;
   document.querySelectorAll('.slideshow').forEach(function (ss) {
     var slides = ss.querySelectorAll('.slide');
     if (!slides.length) return;
